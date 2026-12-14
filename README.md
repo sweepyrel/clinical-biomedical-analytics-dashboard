@@ -1,69 +1,57 @@
-<div align="center">
-
 # Clinical & Biomedical Analytics Dashboard
 
 **From patient records to patterns you can actually see.**
 
-An interactive healthcare analytics dashboard built with **HTML, CSS, vanilla JavaScript, and Chart.js**, featuring **13 interactive charts, 6 live filters, KPI cards, and a patient records table.**
+An interactive healthcare analytics dashboard built with **HTML, CSS, vanilla JavaScript, and Chart.js**, featuring **13 interactive charts, 6 live filters, 5 KPI cards, and a healthcare records table.**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
+<p align="center">
+  <a href="https://sweepyrel.github.io/clinical-biomedical-analytics-dashboard/">
+    <img src="https://img.shields.io/badge/OPEN%20LIVE%20DASHBOARD-00B8D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Live Dashboard"/>
+  </a>
+</p>
 
-</div>
-
----
-
-## Project Preview
-
-### Overview
-![Dashboard overview](screenshots/dashboard-overview.png)
-
-### Charts
-![Dashboard charts](screenshots/dashboard-charts-1.png)
-![Dashboard charts](screenshots/dashboard-charts-2.png)
-
-### Patient Records
-![Patient records table](screenshots/dashboard-table.png)
-
-*Showing the first rows of the 100 patient records.*
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js"/>
+</p>
 
 ---
 
 ## About the Project
 
-I built this dashboard as my capstone project for **IBM SkillsBuild University Education**, a program run by IBM and Hacktiv8 that focuses on practical AI skills. My goal was simple: **turn a patient dataset into something that is easy to explore and understand.**
+I built this dashboard as my capstone project for **IBM SkillsBuild University Education**, a program run by IBM and Hacktiv8 that focuses on practical AI skills.
 
-Rather than creating a few static charts, I wanted the dashboard to behave like an actual analytics interface. Users can apply filters and see the KPIs, charts, and patient table update instantly.
+My goal was simple: **turn a healthcare dataset into something easy to explore and understand.**
 
-The dashboard explores 100 patient records and answers questions such as:
+Rather than creating static charts, I wanted to build an interactive analytics interface where users can apply filters and immediately see the KPIs, visualizations, and records update.
 
-* Which medical conditions appear most frequently?
-* How are admissions distributed across different admission types?
-* How does billing vary between medical conditions?
-* What does the length of stay look like across patient groups?
-* How are age, gender, test results, and other variables distributed?
+The dashboard explores 100 synthetic healthcare records and helps users investigate questions such as:
+
+- Which medical conditions appear most frequently?
+- How are admissions distributed across different admission types?
+- How does billing vary between medical conditions?
+- What does the length of stay look like across different groups?
+- How are age, gender, test results, and other variables distributed?
 
 **Change a filter, and the dashboard responds.**
 
 ## Features
 
-| Feature                   | Description                                                                            |
-| ------------------------- | -------------------------------------------------------------------------------------- |
-| **6 live filters**        | Gender, age group, medical condition, admission type, test results, and medication     |
-| **5 KPI cards**           | Patient count, average age, average length of stay, total records, and average billing |
-| **13 interactive charts** | Donut, bar, stacked bar, horizontal bar, polar area, line, and scatter charts          |
-| **Patient records table** | Browse individual records with visual indicators for admission type and test results   |
-| **Dark theme**            | Clean interface designed for comfortable data exploration                              |
-| **One-click reset**       | Clear all filters and return to the full dataset                                       |
+| Feature | Description |
+|---|---|
+| **6 Interactive Filters** | Gender, age group, medical condition, admission type, test results, and medication |
+| **5 KPI Cards** | Total records, average age, average length of stay, total billing, and average billing |
+| **13 Interactive Charts** | Donut, bar, stacked bar, horizontal bar, polar area, line, and scatter charts |
+| **Healthcare Records Table** | Browse individual records and their clinical attributes |
+| **Dark Theme** | Clean interface designed for comfortable data exploration |
+| **One-Click Reset** | Clear all filters and return to the full dataset |
 
 ## What's Inside
 
 <details>
-<summary><b>13 Charts</b></summary>
-
-<br>
+<summary><b>Explore the 13 Charts</b></summary>
 
 1. Medical condition distribution
 2. Admission type breakdown
@@ -85,20 +73,21 @@ The dashboard explores 100 patient records and answers questions such as:
 
 The dashboard is built without a frontend framework.
 
-* **HTML5**: dashboard structure and components
-* **CSS3**: layout, styling, and dark theme
-* **Vanilla JavaScript**: data loading, filtering, calculations, DOM updates, and chart rendering
-* **Chart.js**: interactive data visualization
-* **JSON**: structured patient dataset
-* **Inter**: interface typography
+- **HTML5:** Dashboard structure and components
+- **CSS3:** Layout, styling, and dark theme
+- **Vanilla JavaScript:** Data loading, filtering, calculations, DOM updates, and chart rendering
+- **Chart.js:** Interactive data visualization
+- **JSON:** Structured healthcare dataset
 
 The main workflow is:
 
-**Load data → apply filters → recalculate metrics → update KPIs, charts, and table.**
+**Load data → Apply filters → Recalculate metrics → Update KPIs, charts, and table.**
 
 ## AI-Assisted Development
 
-This project was developed with the help of **IBM Bob**, an AI-powered coding assistant, as part of the IBM SkillsBuild University Education program. I used it to speed up development and explore ideas, then reviewed, tested, and adjusted the result to make sure I understood how the dashboard works.
+This project was developed with the help of **IBM Bob**, an AI-powered coding assistant, as part of the IBM SkillsBuild University Education program.
+
+I used it to accelerate development and explore implementation ideas, while reviewing, testing, and adjusting the code to understand how the dashboard works.
 
 ## Run Locally
 
@@ -128,11 +117,13 @@ http://127.0.0.1:5500/index.html
 ## Project Structure
 
 ```text
-├── index.html            # Dashboard structure
-├── script.js             # Data loading, filtering, KPIs, and charts
-├── style.css             # Dashboard styling
-├── healthcare_data.json  # 100 synthetic patient records
-├── screenshots/          # Project preview images
+├── .github/
+│   └── workflows/
+│       └── static.yml
+├── index.html
+├── script.js
+├── style.css
+├── healthcare_data.json
 └── README.md
 ```
 
@@ -140,35 +131,35 @@ http://127.0.0.1:5500/index.html
 
 The dashboard uses the [Healthcare Dataset](https://www.kaggle.com/datasets/prasad22/healthcare-dataset) from Kaggle, released under the **CC0: Public Domain** license.
 
-The dataset contains **synthetic patient records generated with Python's Faker library**, so the records do not represent real patients.
+The dataset contains synthetic patient records generated with Python's Faker library, so the records do not represent real patients.
 
-For this project, I converted the original CSV into JSON and worked with **100 records** to keep the dashboard lightweight and easy to explore.
+For this project, I converted the original CSV into JSON and used **100 records** to keep the dashboard lightweight and easy to explore.
 
 > **Note:** Because the data is synthetic and the sample is limited, the patterns shown here should not be interpreted as real clinical findings or medical evidence. This project is intended for data analysis and visualization practice.
 
 ## What I Learned
 
-This project helped me practice the full process of turning structured data into an interactive analytics interface.
+This project helped me practice the process of turning structured data into an interactive analytics interface.
 
 I worked on:
 
-* Loading and transforming JSON data with vanilla JavaScript
-* Building dynamic filters that affect multiple visualizations
-* Calculating KPIs from filtered records
-* Choosing chart types based on the question being explored
-* Updating charts and UI components from a shared filter state
-* Structuring a small frontend project without a framework
-* Balancing data density with readability when designing a dashboard
+- Loading and transforming JSON data with vanilla JavaScript
+- Building dynamic filters that affect multiple visualizations
+- Calculating KPIs from filtered records
+- Choosing chart types based on the questions being explored
+- Updating charts and UI components from a shared filter state
+- Structuring a small frontend project without a framework
+- Balancing data density with readability when designing a dashboard
 
-One of my main takeaways was that **good data visualization is not just about making charts look good. It's about making the information easier to understand and explore.**
+One of my main takeaways was that **good data visualization is not just about making charts look good. It's about making information easier to understand and explore.**
 
 ## Future Improvements
 
-* [ ] Export filtered records to CSV
-* [ ] Add patient search and table sorting
-* [ ] Add a light/dark theme toggle
-* [ ] Support the full dataset with pagination
-* [ ] Add more advanced analytics and derived metrics
+- [ ] Export filtered records to CSV
+- [ ] Add patient search and table sorting
+- [ ] Add a light/dark theme toggle
+- [ ] Support the full dataset with pagination
+- [ ] Add more advanced analytics and derived metrics
 
 ## About Me
 
